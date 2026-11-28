@@ -1,0 +1,63 @@
+diff --git a/SKILL.md b/SKILL.md
+index 39f5235..9de5506 100644
+--- a/SKILL.md
++++ b/SKILL.md
+@@ -674,13 +674,15 @@ LLMs hallucinate plausible-sounding but nonexistent papers, especially for appli
+ ### Stage 3b — Canonical Model Matching
+ - Prompt: `prompts/03b-canonical-model-match.md`
+ - Output: `outputs/canonical_model_match.md`
+-- Inputs: `outputs/research_puzzle.md`, `outputs/literature_positioning.md`, `outputs/persona_council.md`, `model_library/` (all files)
++- Inputs: `outputs/research_puzzle.md`, `outputs/literature_positioning.md`, `outputs/persona_council.md`, `model_library/` (including relevant subdirectories)
+ - Gate: **Gate 2b** (Canonical Fit) then **Gate 2c** (Theory Lineage) — run both sequentially | HiL: none → proceed to Stage 4
+ - **EC mode:** also read the "Empirical-Companion Mode Addendum" at the end of the prompt file, and apply it. Strictness is unchanged; the addendum adds an assessment of the researcher's stated model-family preference.
+ - Note: if the research involves human capital, labor, automation, or AI-labor topics, the prompt explicitly requires checking `model_library/human_capital_and_labor/`
+ - Note: if the research involves market structure, pricing, platforms, or entry/competition topics, check `model_library/io/`
+ - Note: if the research involves trade patterns, trade liberalization, exporter behavior, or gains from trade, check `model_library/comparative-advantage-ricardian.md`, `model_library/heckscher-ohlin.md`, `model_library/new-trade-theory-krugman.md`, `model_library/melitz-firm-heterogeneity.md`
+-- Note: if the research involves regional/spatial dynamics, internal migration, regional convergence, local labor market adjustment, or the dynamic effects of trade shocks across regions, check `model_library/dynamic-spatial-general-equilibrium.md` and `model_library/trade-labor-dynamics-china-shock.md`
++- For housing, local public goods, urban employment centers, or regional market access, check `model_library/urban_and_regional/`.
++- For rural–urban migration, farm tenure, access to jobs, agricultural hinterlands, migrant networks, or income risk across locations, check `model_library/spatial_development/`. For questions that combine urban housing and rural–urban mobility, check both directories.
++- For regional convergence, local labor market adjustment over time, or the dynamic effects of trade shocks, check `model_library/dynamic-spatial-general-equilibrium.md` and `model_library/trade-labor-dynamics-china-shock.md`.
+ - Note: if the research involves admission cutoffs, threshold scores, exam ranks, school choice, or any centrally rationed assignment, check `model_library/matching-with-cutoffs.md` in addition to `model_library/matching-models.md`
+ - Note: if the research involves job risk, workplace violence, hours, or any non-wage job attribute, check `model_library/human_capital_and_labor/compensating-differentials.md`; if wages in the setting are administratively set, that file's regulated-wage extension is the relevant part
+ - Note: if the research involves entry into an occupation with a multi-year training pipeline (medicine, law, engineering, licensed trades), check `model_library/human_capital_and_labor/cobweb-supply-lags.md` for the training-lag dynamics before treating an entry decline as a permanent repricing
+diff --git a/prompts/03b-canonical-model-match.md b/prompts/03b-canonical-model-match.md
+index bf5a7ec..4dc8f4a 100644
+--- a/prompts/03b-canonical-model-match.md
++++ b/prompts/03b-canonical-model-match.md
+@@ -7,7 +7,7 @@ Before building Model Primitives, this stage compares the research idea against
+ - `outputs/research_puzzle.md` — refined research question with central tension, mechanism, and scope
+ - `outputs/literature_positioning.md` — literature map identifying which model traditions the paper will engage with
+ - `outputs/persona_council.md` — five-persona verdict that clarifies the most promising theoretical direction
+-- All files in `model_library/` — the canonical model pattern library
++- The canonical model cards in `model_library/`, including relevant topic subdirectories
+ 
+ ## Output
+ - Write to: `outputs/canonical_model_match.md`
+@@ -25,7 +25,13 @@ Extract:
+ 5. The type of result sought (existence, characterization, comparative statics, welfare, implementation)
+ 
+ ### Step 2 — Screen All Model Families
+-For each model family in `model_library/` (general models) and `model_library/human_capital_and_labor/` (if the research involves human capital, labor, education, or technology-labor interaction), ask:
++Scan the general model cards in `model_library/` and the topic subdirectories relevant to the question:
++
++- Check `model_library/urban_and_regional/` for housing, land rents, urban subcenters, residential sorting, and regional market access.
++- Check `model_library/spatial_development/` for rural–urban migration, agricultural land tenure, spatial job search, farming near towns, migrant networks, and risk sharing across locations. Compare candidates from both spatial directories when the question links urban housing to migration or labor-market access.
++- Check `model_library/human_capital_and_labor/` for human capital, labor, education, or technology–labor interaction. Check `model_library/io/` for market structure, pricing, platforms, or competition.
++
++For each candidate model family, ask:
+ 
+ > Does this research question fit under this model family's "Canonical Economic Question" or "When to Use This Model" conditions?
+ 
+diff --git a/prompts/gate-02b-canonical-fit.md b/prompts/gate-02b-canonical-fit.md
+index 5acbce4..021864d 100644
+--- a/prompts/gate-02b-canonical-fit.md
++++ b/prompts/gate-02b-canonical-fit.md
+@@ -25,6 +25,8 @@ Procedure:
+ - If a clearly relevant family is absent with no explanation, this is a FAIL
+ - If a relevant family is mentioned in the excluded section with a credible reason, this is PASS
+ 
++Check the relevant cards in `model_library/urban_and_regional/` and `model_library/spatial_development/` when household or firm location is central to the research puzzle. Stage 3b lists topics covered by each directory.
++
+ Human capital / labor check: if the research involves any of the following topics, verify that the corresponding `model_library/human_capital_and_labor/` families were considered:
+ - Human capital investment → check Becker, Ben-Porath, Mincer
+ - Returns to education → check Roy, Heckman Selection, Heckman Treatment Effects
