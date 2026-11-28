@@ -45,7 +45,7 @@ The quasilinear example values net income and assumes workers can meet rent and 
 Let $U(d)$ and $W(d)$ be the values of unemployment and employment for a worker at $d$. In the fixed-residence example with wage $w$ and accepted offers,
 
 $$
-\rho U=b-r(d)+\max_{s\geq0}\{s\lambda(d)(W-U)-k(s,d)\},
+\rho U=b-r(d)+\max_{s\geq0}\lbrace s\lambda(d)(W-U)-k(s,d)\rbrace,
 \qquad
 \rho W=w-r(d)-t(d)+\delta(U-W).
 $$
@@ -64,7 +64,7 @@ A distant address can raise the cost of each search trip or lower the rate of pr
 
 ## Common Propositions
 
-- In the fixed-residence example, take $k(s,d)=c(s)+a(d)s$ with $c''>0$, fixed contact efficiency, and an interior solution. Define $z=\lambda(W-U)-a(d)=c'(s)$. Subtracting the value equations gives $(\rho+\delta)(z+a(d))/\lambda+\max_s\{zs-c(s)\}=w-b-t(d)$. At given commute cost, increasing the cost per unit of search lowers $z$ and therefore effort. This result accounts for the endogenous change in the surplus from employment.
+- In the fixed-residence example, take $k(s,d)=c(s)+a(d)s$ with $c''>0$, fixed contact efficiency, and an interior solution. Define $z=\lambda(W-U)-a(d)=c'(s)$. Subtracting the value equations gives $(\rho+\delta)(z+a(d))/\lambda+\max_s\lbrace zs-c(s)\rbrace=w-b-t(d)$. At given commute cost, increasing the cost per unit of search lowers $z$ and therefore effort. This result accounts for the endogenous change in the surplus from employment.
 - With a fixed separation rate, a fall in the accepted-offer arrival rate raises stationary unemployment at a fixed residence.
 - A city can exhibit spatial mismatch even if households voluntarily choose a cheaper address. In equilibrium, location decisions depend on the entire income and cost comparison.
 

@@ -46,7 +46,7 @@ Competitive bids and land use satisfy
 
 $$
 B_k(d)=q_k(p_k-\tau_k d)-c_k,\qquad
-r(d)=\max\{r_A,B_1(d),\ldots,B_K(d)\}.
+r(d)=\max\lbrace r_A,B_1(d),\ldots,B_K(d)\rbrace.
 $$
 
 A crop is grown where its bid is highest and exceeds the outside-use bid. Equal bids permit either use at a boundary. Let $A_k=q_kp_k-c_k$ and $T_k=q_k\tau_k$. For $T_i\ne T_j$, the intersection of two crop bids lies at

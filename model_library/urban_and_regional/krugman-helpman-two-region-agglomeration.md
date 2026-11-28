@@ -16,7 +16,7 @@ When will access to large markets and local varieties draw workers and producers
 
 ## Typical Primitives
 
-- Regions $i,j\in\{1,2\}$ have housing supplies $H_i>0$, one tradable industry, and labor $L_i$. Workers live where they work. The national labor force is $\bar L>0$.
+- Regions $i,j\in\lbrace 1,2\rbrace$ have housing supplies $H_i>0$, one tradable industry, and labor $L_i$. Workers live where they work. The national labor force is $\bar L>0$.
 - Preferences are Cobb–Douglas over a CES basket of differentiated tradables and local housing, with tradables expenditure share $\mu\in(0,1)$ and variety elasticity $\sigma>1$.
 - Each variety requires $f+a q$ units of labor for output $q$, with $f,a>0$. A unit arriving in region $j$ uses $\tau_{ij}\geq1$ units at the factory, with $\tau_{ii}=1$.
 - Under Helpman's ownership rule each worker holds the same share of all housing stocks, so the housing dividend stays with a worker who moves. Housing expenditures depend on rent at the place of residence.

@@ -51,7 +51,7 @@ A household's payoff is $w(y)-t|x-y|-s_H r(x)$. An active firm's profits are $a+
 For a common worker utility $\bar u$ and free entry, the residential and business bid rents are
 
 $$
-B_H(x)=\frac{\max_y\{w(y)-t|x-y|\}-\bar u}{s_H},
+B_H(x)=\frac{\max_y\lbrace w(y)-t|x-y|\rbrace-\bar u}{s_H},
 \qquad
 B_F(x)=\frac{a+\eta A(x)-m w(x)}{s_F}.
 $$

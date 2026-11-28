@@ -42,7 +42,7 @@ The household budget is $c+p(d)h=w-T(d)$. On occupied land, the amount of floor 
 
 ## Equilibrium Concept or Solution Concept
 
-Households attain the same utility $\bar u$ at occupied distances. Competition among developers yields $r(d)=\max_s\{p(d)F(s)-is\}$ and $p(d)F'(s(d))=i$ at an interior choice. At the margin between urban and outside use, $r(\bar d)=r_A$. The population equation supplies the remaining condition in the closed city. With free migration, outside utility pins down $\bar u$ and the population equation measures the resulting population.
+Households attain the same utility $\bar u$ at occupied distances. Competition among developers yields $r(d)=\max_s\lbrace p(d)F(s)-is\rbrace$ and $p(d)F'(s(d))=i$ at an interior choice. At the margin between urban and outside use, $r(\bar d)=r_A$. The population equation supplies the remaining condition in the closed city. With free migration, outside utility pins down $\bar u$ and the population equation measures the resulting population.
 
 ## Main Mechanism
 

@@ -41,7 +41,7 @@ Choose total farm labor $n$, the division between hired and family labor, operat
 With complete markets and rental land, the farm problem and household full income are
 
 $$
-\pi(p,w,r;z)=\max_{A,n}\{pF(A,n;z)-wn-rA\},
+\pi(p,w,r;z)=\max_{A,n}\lbrace pF(A,n;z)-wn-rA\rbrace,
 \qquad
 Y^{\mathrm{full}}=\pi+r\bar A+w\bar T.
 $$

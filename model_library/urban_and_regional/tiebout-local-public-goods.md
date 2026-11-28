@@ -17,7 +17,7 @@ Who chooses to live in each jurisdiction when households value local public serv
 ## Typical Primitives
 
 - Tiebout (1956) describes informed and mobile residents choosing among many communities, with local fiscal bundles, no intercommunity spillovers, and a cost-minimizing size for each community. Local governments below that size seek residents, while those above it seek a smaller population.
-- For a two-jurisdiction version let $j\in\{A,B\}$ have public service level $g_j$ and lump-sum tax $\tau_j$. Each household occupies one dwelling at rental price $p_j$. Let $S_j(p_j)$ be the quantity of housing supplied.
+- For a two-jurisdiction version let $j\in\lbrace A,B\rbrace$ have public service level $g_j$ and lump-sum tax $\tau_j$. Each household occupies one dwelling at rental price $p_j$. Let $S_j(p_j)$ be the quantity of housing supplied.
 - A household of income $y$ and taste $\theta\geq0$ chooses $j$ to maximize $y-p_j-\tau_j+\theta g_j$. Take incomes high enough for the relevant choices to be feasible. Let $F$ be the distribution of tastes. The quasilinear version sorts by taste, taking income and affordability as given.
 
 ## Timing
@@ -45,8 +45,8 @@ Each household can live in one community and must afford housing and taxes there
 A residential sorting equilibrium consists of rents and households' location choices such that each household chooses its preferred affordable bundle and both housing markets clear. With $g_B>g_A$, fixed rents and taxes, and all relevant choices affordable, households select $B$ when
 
 $$
-\theta\geq\theta^*,\qquad
-\theta^*=\frac{p_B+\tau_B-p_A-\tau_A}{g_B-g_A}.
+\theta\geq\theta^{\ast},\qquad
+\theta^{\ast}=\frac{p_B+\tau_B-p_A-\tau_A}{g_B-g_A}.
 $$
 
 For continuously distributed tastes, $\Pr(B)=1-F(\theta^*)$ with the usual tail values at the support boundaries. With fixed supplies of both housing types and full occupancy, quantities determine the cutoff and the indifference condition determines the rent difference. An outside option or a supply condition can anchor absolute rent levels when the analysis requires them.
@@ -57,7 +57,7 @@ Moving changes the bundle of public services and taxes a household consumes. Hig
 
 ## Common Propositions
 
-- The cutoff sorts high-$\theta$ households into the high-service jurisdiction. The result follows directly from the utility difference in the two-community version.
+- The cutoff sorts households with high $\theta$ into the high-service jurisdiction. The result follows directly from the utility difference in the two-community version.
 - At given taxes and rents, improving services in $B$ weakly increases demand for its housing. With both stocks fixed, all units occupied, and the same one-dimensional taste ordering, the sorting cutoff stays fixed and the rent difference adjusts. In a richer model, a change in which households value the bundle most can change composition even at fixed stock.
 - A fiscal reform can affect local outcomes by changing who lives in the jurisdiction, even with the original residents' preferences held fixed.
 
